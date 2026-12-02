@@ -1,0 +1,12 @@
+[
+ {
+  "method": "GET",
+  "url": "https://tidewell.breezy.hr/json",
+  "response": "[{\"id\":\"a1b2c3d4e5f6\",\"friendly_id\":\"a1b2c3d4e5f6-gtm-operations-analyst\",\"name\":\"GTM Operations Analyst\",\"url\":\"https://tidewell.breezy.hr/p/a1b2c3d4e5f6-gtm-operations-analyst\",\"published_date\":\"2026-11-13T09:00:00.000Z\",\"location\":{\"name\":\"London, England, United Kingdom\",\"country\":{\"name\":\"United Kingdom\",\"id\":\"GB\"},\"is_remote\":false},\"locations\":[]},{\"id\":\"f6e5d4c3b2a1\",\"friendly_id\":\"f6e5d4c3b2a1-chef\",\"name\":\"Chef\",\"url\":\"https://tidewell.breezy.hr/p/f6e5d4c3b2a1-chef\",\"published_date\":\"2026-11-01T09:00:00.000Z\",\"location\":{\"name\":\"Remote\",\"is_remote\":true},\"locations\":[]}]"
+ },
+ {
+  "method": "GET",
+  "url": "https://tidewell.breezy.hr/p/a1b2c3d4e5f6-gtm-operations-analyst",
+  "response": "<html><body><div class=\"banner\"></div><div class=\"description\"><p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.</p></div></div><div class=\"apply-bottom\"></div></body></html>"
+ }
+]

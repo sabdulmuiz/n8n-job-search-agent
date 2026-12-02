@@ -1,0 +1,56 @@
+[
+  {
+    "label": "Gemini Flash (free)",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-3.8-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "paid": false
+  },
+  {
+    "label": "Gemini Flash-Lite (free)",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-3.1-flash-lite",
+    "api_key_env": "GEMINI_API_KEY",
+    "paid": false
+  },
+  {
+    "label": "Groq (free)",
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-120b",
+    "api_key_env": "GROQ_API_KEY",
+    "paid": false,
+    "extra": {
+      "reasoning_effort": "low"
+    }
+  },
+  {
+    "label": "Claude Haiku",
+    "base_url": "https://api.anthropic.com/v1",
+    "model": "claude-haiku-5-5",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "paid": true,
+    "json_mode": false,
+    "price_in_per_mtok": 0.1,
+    "price_out_per_mtok": 0.5,
+    "price_note": "Prompts under 100k tokens. Check current pricing before running."
+  },
+  {
+    "label": "GPT mini",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-5-mini",
+    "api_key_env": "OPENAI_API_KEY",
+    "paid": true,
+    "price_in_per_mtok": 0.25,
+    "price_out_per_mtok": 2.0,
+    "price_note": "Set the current mini model and its price before running."
+  },
+  {
+    "label": "Mock (test only)",
+    "base_url": "http://127.0.0.1:8787/llm",
+    "model": "mock",
+    "api_key_env": "MOCK_KEY",
+    "no_key": true,
+    "paid": false,
+    "disabled_by_default": true
+  }
+]

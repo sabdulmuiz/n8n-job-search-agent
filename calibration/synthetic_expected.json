@@ -1,0 +1,14 @@
+[
+  { "example_id": "company-0", "job_id": "c0-r1", "expected_tier": "A",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-1", "job_id": "c1-r1", "expected_tier": "A",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-2", "job_id": "c2-r1", "expected_tier": "B",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-2", "job_id": "c2-r2", "expected_tier": "Skip", "expected_disqualified": true,  "expected_contact": null },
+  { "example_id": "company-3", "job_id": "c3-r1", "expected_tier": "B",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-4", "job_id": "c4-r1", "expected_tier": "Skip", "expected_disqualified": true,  "expected_contact": null },
+  { "example_id": "company-5", "job_id": "c5-r1", "expected_tier": "Skip", "expected_disqualified": false, "expected_contact": null },
+  { "example_id": "company-6", "job_id": "c6-r1", "expected_tier": "Skip", "expected_disqualified": true,  "expected_contact": null },
+  { "example_id": "company-7", "job_id": "c7-r1", "expected_tier": "A",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-8", "job_id": "c8-r1", "expected_tier": "A",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-9", "job_id": "c9-r1", "expected_tier": "B",    "expected_disqualified": false, "expected_contact": 1 },
+  { "example_id": "company-9", "job_id": "c9-r2", "expected_tier": "Skip", "expected_disqualified": true,  "expected_contact": null }
+]

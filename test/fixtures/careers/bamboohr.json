@@ -1,0 +1,12 @@
+[
+ {
+  "method": "GET",
+  "url": "https://quillfarm.bamboohr.com/careers/list",
+  "response": "{\"meta\":{\"totalCount\":3},\"result\":[{\"id\":\"41\",\"jobOpeningName\":\"Revenue Operations Analyst\",\"departmentLabel\":\"Sales\",\"employmentStatusLabel\":\"Full-Time\",\"location\":{\"city\":\"Dubai\",\"state\":\"Dubai\"},\"atsLocation\":{\"country\":\"United Arab Emirates\",\"state\":\"Dubai\",\"city\":\"Dubai\"},\"isRemote\":null,\"locationType\":\"0\"},{\"id\":\"42\",\"jobOpeningName\":\"Warehouse Associate\",\"departmentLabel\":\"Ops\",\"location\":{\"city\":\"Dubai\",\"state\":null},\"atsLocation\":{\"country\":\"United Arab Emirates\"},\"isRemote\":null,\"locationType\":\"0\"},{\"id\":\"43\",\"jobOpeningName\":\"Business Analyst\",\"departmentLabel\":\"Product\",\"location\":{\"city\":null,\"state\":null},\"atsLocation\":{},\"isRemote\":true,\"locationType\":\"1\"}]}"
+ },
+ {
+  "method": "GET",
+  "url": "https://quillfarm.bamboohr.com/careers/41/detail",
+  "response": "{\"result\":{\"jobOpening\":{\"jobOpeningName\":\"Revenue Operations Analyst\",\"datePosted\":\"2026-11-12\",\"location\":{\"city\":\"Dubai\",\"state\":\"Dubai\",\"addressCountry\":\"United Arab Emirates\"},\"description\":\"<p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.</p>\"}}}"
+ }
+]

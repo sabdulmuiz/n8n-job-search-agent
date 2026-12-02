@@ -1,0 +1,12 @@
+[
+ {
+  "method": "GET",
+  "url": "https://saltbay.zohorecruit.com/jobs/Careers",
+  "response": "<html><body><input type=\"hidden\" value=\"[{&#34;id&#34;:&#34;700001&#34;,&#34;Posting_Title&#34;:&#34;Business Analyst&#34;,&#34;Job_Opening_Name&#34;:&#34;Business Analyst&#34;,&#34;City&#34;:&#34;Riyadh&#34;,&#34;State&#34;:&#34;None&#34;,&#34;Country&#34;:&#34;Saudi Arabia&#34;,&#34;Remote_Job&#34;:&#34;false&#34;,&#34;Publish&#34;:&#34;true&#34;},{&#34;id&#34;:&#34;700002&#34;,&#34;Posting_Title&#34;:&#34;IT Support Engineer&#34;,&#34;City&#34;:&#34;Dubai&#34;,&#34;Country&#34;:&#34;United Arab Emirates&#34;,&#34;Remote_Job&#34;:&#34;false&#34;,&#34;Publish&#34;:&#34;true&#34;}]\" id=\"jobs\"></body></html>"
+ },
+ {
+  "method": "GET",
+  "url": "https://saltbay.zohorecruit.com/jobs/Careers/700001",
+  "response": "<html><script>var d = \"{\\x22Job_Description\\x22:\\x22<p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.<\\\\\\/p>\\x22,\\x22City\\x22:\\x22Riyadh\\x22}\";</script></html>"
+ }
+]

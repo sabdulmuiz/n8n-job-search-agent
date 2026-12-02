@@ -1,0 +1,7 @@
+[
+ {
+  "method": "GET",
+  "url": "https://larchworks.jobs.personio.de/xml?language=en",
+  "response": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><workzag-jobs><position><id>900101</id><office>Amsterdam</office><department>Strategy</department><name>Strategy Associate</name><jobDescriptions><jobDescription><name>Your role</name><value><![CDATA[<p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.</p>]]></value></jobDescription></jobDescriptions><employmentType>permanent</employmentType><seniority>experienced</seniority><createdAt>2026-11-12T08:00:00+00:00</createdAt></position><position><id>900102</id><office>Berlin</office><name>Office Manager</name><jobDescriptions></jobDescriptions><createdAt>2026-10-01T08:00:00+00:00</createdAt></position></workzag-jobs>"
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "n8n-job-search-agent",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "n8n workflow: research target companies daily, score fit, find the right contact, draft outreach for review, all recorded in your Excel job-search tracker",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "mock": "node test/mock_server.mjs",
+    "test": "bash test/run_e2e.sh live && bash test/run_e2e.sh dry && bash test/run_e2e.sh empty",
+    "eval": "node eval/compare_models.mjs",
+    "upgrade-workbook": "python3 tools/upgrade_tracker.py"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "1.64.1"
+  }
+}

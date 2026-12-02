@@ -1,0 +1,18 @@
+[
+ {
+  "method": "GET",
+  "url": "https://careers.oakmere.example/careersection/ext/jobsearch.ftl?lang=en",
+  "response": "<html><script>var u = \"/careersection/rest/jobboard/searchjobs?lang=en&portal=88001234\";</script></html>"
+ },
+ {
+  "method": "POST",
+  "url": "https://careers.oakmere.example/careersection/rest/jobboard/searchjobs?lang=en&portal=88001234",
+  "body": "{\"multilineEnabled\":false,\"sortingSelection\":{\"sortBySelectionParam\":\"3\",\"ascendingSortingOrder\":\"false\"},\"fieldData\":{\"fields\":{\"KEYWORD\":\"\",\"LOCATION\":\"\"},\"valid\":true},\"filterSelectionParam\":{\"searchFilterSelections\":[]},\"advancedSearchFiltersSelectionParam\":{\"searchFilterSelections\":[]},\"pageNo\":1}",
+  "response": "{\"requisitionList\":[{\"jobId\":\"1\",\"contestNo\":\"510077\",\"column\":[\"Data Analyst\",\"[\\\"United Arab Emirates-Dubai\\\"]\",\"13/11/2026\"],\"linkedColumn\":0,\"locationsColumns\":[1]},{\"jobId\":\"2\",\"contestNo\":\"510078\",\"column\":[\"Site Engineer\",\"[\\\"Saudi Arabia-Riyadh\\\"]\",\"02/11/2026\"],\"linkedColumn\":0,\"locationsColumns\":[1]}],\"pagingData\":{\"currentPageNo\":1,\"pageSize\":25,\"totalCount\":2}}"
+ },
+ {
+  "method": "GET",
+  "url": "https://careers.oakmere.example/careersection/ext/jobdetail.ftl?job=510077&lang=en",
+  "response": "<html><input type=\"hidden\" name=\"initialHistory\" id=\"initialHistory\" value=\"ftlx0!|!requisitionDescriptionInterface!|!Data Analyst!|!510077!|!!*!%3Cp%3EYou%20will%20own%20revenue%20reporting%2C%20pipeline%20analysis%20and%20CRM%20data%20quality%20across%20the%20sales%20team.%20Requirements%3A%202%2B%20years%20in%20revenue%20operations%20or%20business%20analysis%2C%20SQL%2C%20Salesforce%20or%20HubSpot%2C%20and%20clear%20written%20English.%20The%20team%20works%20closely%20with%20finance%20and%20marketing%20on%20forecasts%20and%20planning.%3C%2Fp%3E\" /></html>"
+ }
+]

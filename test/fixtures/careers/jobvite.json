@@ -1,0 +1,12 @@
+[
+ {
+  "method": "GET",
+  "url": "https://jobs.jobvite.com/marlowsys/jobs",
+  "response": "<table class=\"jv-job-list\"><tr><td class=\"jv-job-list-name\"><a href=\"/marlowsys/job/oAb12Cd3\">Business Systems Analyst</a></td><td class=\"jv-job-list-location\"> London, United Kingdom </td></tr><tr><td class=\"jv-job-list-name\"><a href=\"/marlowsys/job/oXy98Zw7\">Payroll Accountant</a></td><td class=\"jv-job-list-location\"> Doha, Qatar </td></tr></table>"
+ },
+ {
+  "method": "GET",
+  "url": "https://jobs.jobvite.com/marlowsys/job/oAb12Cd3",
+  "response": "<html><div class=\"jv-job-detail-description\"><p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.</p></div><div class=\"jv-job-detail-apply\"></div></html>"
+ }
+]

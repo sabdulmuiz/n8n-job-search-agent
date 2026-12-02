@@ -1,0 +1,23 @@
+Name,Company,Their Role,Type,Market,Channel,Date Sent,Replied?,Reply Date,Follow-up Due,Linked Pipeline ID,Outcome,Notes,LinkedIn Profile,Email,Email Status,Phone,Phone Source,Contact Check,Contact Source,Ask Variant,LinkedIn Note (draft),Email / InMail (draft),Follow-up Sent,Run ID
+Omar Page,Page Co,from result,Hiring manager,UAE,LinkedIn,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",9,,"LinkedIn only (not found). Draft for BI Analyst: review, then send yourself. Reads almost the same as the note to Hana Yusuf: add a line about them before sending.",https://www.linkedin.com/in/omar-page,,not found,+971 4 555 0177,Hunter enrichment (LinkedIn profile),No email found,"hiring_manager: current, in market",A,"Hi Omar, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Would you be open to a 10-minute call this week?",,,20261105T0121-live
+Rania Saleh,Sand Dunes Co,from result,Hiring team,Saudi Arabia,LinkedIn,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",10,,"LinkedIn only (contact_check: Check: email is at sanddunes.example; no company Domain in Targets to confirm it). Draft for GTM Engineer: review, then send yourself.",https://www.linkedin.com/in/rania-hiring,rania@sanddunes.example,valid (2026-10-30),+966 11 555 0123,"Hunter enrichment (email) - unconfirmed, see Contact Check",Check: email is at sanddunes.example; no company Domain in Targets to confirm it,"hiring_team (your Hiring Contact): current, in market",B,"Hi Rania, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Could I send you my CV directly?",,,20261105T0121-live
+Noor Desert,Desert Fintech,from result,Hiring team,UAE,LinkedIn,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",11,,"LinkedIn only (not found). Draft for Business Analyst: review, then send yourself. Reads almost the same as the note to Hana Yusuf: add a line about them before sending.",https://www.linkedin.com/in/noor-desert-hr,,not found,none found,Hunter,No email found,"named in the posting: current, in market",A,"Hi Noor, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Would you be open to a 10-minute call this week?",,,20261105T0121-live
+Layla Haddad,Falcon Analytics,from result,Hiring manager,UAE,Email,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",12,,"Draft for Data Analyst: review, then send yourself. Reads almost the same as the note to Hana Yusuf: add a line about them before sending.",https://www.linkedin.com/in/layla-haddad-fa,layla.haddad@falcon-analytics.example,valid (2026-10-15),+971 4 555 0101,Hunter Email Finder,Verified: LinkedIn + location match,"hiring_manager: current, in market",A,"Hi Layla, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Would you be open to a 10-minute call this week?","Subject: Data Analyst role
+
+Hi Layla,
+
+Your Data Analyst opening fits my 3 years in B2B sales and my SQL and Power BI work.
+
+Would you be open to a 10-minute call this week?
+
+Alex",,20261105T0121-live
+Karim Aziz,Mirage Data,from result,Hiring manager,UAE,LinkedIn,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",13,,"LinkedIn only (email status accept_all). Draft for Data Analyst: review, then send yourself. Reads almost the same as the note to Hana Yusuf: add a line about them before sending.",https://www.linkedin.com/in/karim-aziz,karim@mirage-data.example,accept_all (2026-10-25),+971 2 555 0199,Hunter enrichment (email),Likely: location matches,"hiring_manager: current, in market",A,"Hi Karim, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Would you be open to a 10-minute call this week?",,,20261105T0121-live
+Maha Ali,Oryx Data,HR Manager,Recruiter,Qatar,Email,,,,"=IF(OR([@[Date Sent]]="""",[@[Replied?]]=""Yes""),"""",[@[Date Sent]]+7)",15,,"Draft for Data Analyst: review, then send yourself.",https://www.linkedin.com/in/maha-ali-oryx,maha.ali@oryx.example,valid (2026-10-20),+974 4400 1234,Hunter Domain Search,Verified: Hunter lists this person at the company and LinkedIn shows the company,Hunter domain search (hr): Hunter lists them at the company; Google shows their LinkedIn with the company,A,"Hi Maha, your role caught my eye. I bring 3 years of B2B sales and SQL/Power BI work. Happy to send a CV if you're working on anything similar.","Subject: Data Analyst role
+
+Hi Maha,
+
+Your Data Analyst opening fits my 3 years in B2B sales and my SQL and Power BI work.
+
+Happy to send a CV if you're working on anything similar.
+
+Alex",,20261105T0121-live

@@ -1,0 +1,69 @@
+{
+  "_about": "The Excel tables the agent reads and writes. tools/upgrade_tracker.py builds them; test/check_e2e.mjs checks every row the agent writes against these columns. 'columns' are yours (from the Job Search Tracker); 'agent_columns' are added to the right and filled by the agent. Formulas are written the way you would type them in Excel.",
+  "pipeline": {
+    "sheet": "Pipeline",
+    "table": "PipelineTbl",
+    "columns": ["ID", "Date Added", "Company", "Role", "Track", "Market", "Tier", "Source", "Job Link", "Posted Date", "Visa Sponsored?", "Salary (as listed)", "CV Version", "Applied Date", "Status", "Contact Name", "Contact Role", "Contact Email / LinkedIn", "Outreach Date", "Interview Date", "Follow-up Due", "Days Since Applied", "Next Action", "Notes"],
+    "agent_columns": ["Fit Score", "Fit Reason", "Missing Info", "Apply Link", "Job ID", "Date Source", "Found Via", "Run ID", "Agent Version", "Found By", "LinkedIn Job Link", "LinkedIn URL"],
+    "calculated": {
+      "Follow-up Due": "=IF([@[Applied Date]]<>\"\",[@[Applied Date]]+10,IF([@[Outreach Date]]<>\"\",[@[Outreach Date]]+10,\"\"))",
+      "Days Since Applied": "=IF([@[Applied Date]]=\"\",\"\",TODAY()-[@[Applied Date]])",
+      "LinkedIn Job Link": "=IF([@[LinkedIn URL]]=\"\",\"\",HYPERLINK([@[LinkedIn URL]],\"LinkedIn\"))"
+    },
+    "date_columns": ["Date Added", "Posted Date", "Applied Date", "Outreach Date", "Interview Date", "Follow-up Due"]
+  },
+  "outreach": {
+    "sheet": "Outreach",
+    "table": "OutreachTbl",
+    "columns": ["Name", "Company", "Their Role", "Type", "Market", "Channel", "Date Sent", "Replied?", "Reply Date", "Follow-up Due", "Linked Pipeline ID", "Outcome", "Notes"],
+    "agent_columns": ["LinkedIn Profile", "Email", "Email Status", "Phone", "Phone Source", "Contact Check", "Contact Source", "Ask Variant", "LinkedIn Note (draft)", "Email / InMail (draft)", "Follow-up Sent", "Run ID", "Follow-up (draft)"],
+    "calculated": {
+      "Follow-up Due": "=IF(OR([@[Date Sent]]=\"\",[@[Replied?]]=\"Yes\",[@Outcome]<>\"\",ISNUMBER(SEARCH(\"Not sending\",[@Notes])),ISNUMBER(MATCH(IFERROR(INDEX(PipelineTbl[Status],MATCH([@[Linked Pipeline ID]],PipelineTbl[ID],0)),\"\"),{\"Rejected\",\"Ghosted\",\"Withdrawn\",\"Expired\",\"Not accepting applications\"},0))),\"\",[@[Date Sent]]+7)"
+    },
+    "date_columns": ["Date Sent", "Reply Date", "Follow-up Due", "Follow-up Sent"]
+  },
+  "targets": {
+    "sheet": "Target Companies",
+    "table": "TargetsTbl",
+    "columns": ["Company", "Market", "Sector", "Track Fit", "Careers Page", "Hires Expats / Sponsors?", "Contact Found?", "Status", "Notes"],
+    "agent_columns": ["Website Domain", "Job Link", "Contact's LinkedIn", "Startup", "Company LinkedIn Name", "Last Researched", "Careers Platform", "Careers Board"],
+    "calculated": {},
+    "date_columns": ["Last Researched"]
+  },
+  "holds": {
+    "sheet": "Holds",
+    "table": "HoldsTbl",
+    "columns": ["Date", "Company", "Role", "Stage", "Reason", "Job Link", "Domain", "Run ID"],
+    "agent_columns": [],
+    "calculated": {},
+    "date_columns": ["Date"]
+  },
+  "runs": {
+    "sheet": "Runs",
+    "table": "RunsTbl",
+    "columns": ["run_id", "date", "mode", "targets_total", "targets_due", "skipped_recent", "skipped_parked", "suppressed_companies", "duplicates", "deferred_by_cap", "job_links_in", "job_links_already_handled", "discovery_searches", "discovery_found", "discovery_new_companies", "companies_in", "with_fresh_roles", "fresh_roles", "already_in_pipeline", "roles_scored", "tier_a", "tier_b", "pipeline_rows", "contact_found", "hunter_lookups", "hunter_domain_searches", "contacts_from_hunter_fallback", "outreach_rows", "ready_email", "ready_linkedin_only", "targets_updated", "targets_added", "holds", "llm_calls", "llm_fallbacks", "serper_searches", "hunter_credits_est", "runtime_sec", "model", "prompt_version", "hunter_credits_left", "sponsor_register", "serper_credits_left", "src_li_alert", "src_indeed_alert", "src_gulftalent_alert", "src_naukrigulf_alert", "src_bayt_alert", "src_apify_li", "src_apify_indeed", "src_jsearch", "src_li_search", "src_new_roles", "src_duplicates", "li_pages", "apify_usd_month", "jsearch_month", "sources_broken", "indeed_fallback", "groq_tokens", "groq_tokens_day", "groq_limited", "gemini_requests", "groq_fallback_tokens", "market_focus", "apps_target", "candidates", "topup_rounds", "filled_80_84", "deferred_by_budget", "backlog_never", "backlog_overdue", "note", "nl_register"],
+    "agent_columns": [],
+    "calculated": {},
+    "date_columns": ["date", "sponsor_register", "nl_register"]
+  },
+  "suppression": {
+    "sheet": "Suppression",
+    "table": "SuppressionTbl",
+    "columns": ["Type", "Value", "Reason", "Added"],
+    "agent_columns": [],
+    "calculated": {},
+    "date_columns": ["Added"]
+  },
+  "control": {
+    "sheet": "Dashboard",
+    "table": "ControlTbl",
+    "anchor": "G2",
+    "columns": ["Agent", "Paused Until", "Changed", "Changed By", "Market Focus", "Daily Applications Target"],
+    "agent_columns": [],
+    "calculated": {},
+    "date_columns": ["Paused Until", "Changed"],
+    "values": { "Agent": ["On", "Paused"], "Changed By": ["setup", "button", "auto-resume"],
+      "Market Focus": ["All markets", "UAE", "Saudi Arabia", "UK", "Ireland", "Qatar", "Oman", "Netherlands", "Pakistan", "Remote"] },
+    "defaults": { "Agent": "On", "Market Focus": "All markets", "Daily Applications Target": 15 }
+  }
+}

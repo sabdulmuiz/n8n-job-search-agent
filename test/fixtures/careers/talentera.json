@@ -1,0 +1,17 @@
+[
+ {
+  "method": "GET",
+  "url": "https://careers.reedvale.example/en/job-search-results/",
+  "response": "<a href=\"/en/jobs/business-analyst-riyadh-40211/\">Business Analyst</a><a href=\"/en/jobs/nurse-jeddah-40212/\">Nurse</a>"
+ },
+ {
+  "method": "GET",
+  "url": "https://careers.reedvale.example/en/job-search-results/?page=2",
+  "response": "<p>No more jobs</p>"
+ },
+ {
+  "method": "GET",
+  "url": "https://careers.reedvale.example/en/jobs/business-analyst-riyadh-40211/",
+  "response": "<html><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"JobPosting\",\"title\":\"Business Analyst\",\"datePosted\":\"2026-11-10\",\"description\":\"<p>You will own revenue reporting, pipeline analysis and CRM data quality across the sales team. Requirements: 2+ years in revenue operations or business analysis, SQL, Salesforce or HubSpot, and clear written English. The team works closely with finance and marketing on forecasts and planning.</p>\",\"jobLocation\":{\"@type\":\"Place\",\"address\":{\"addressLocality\":\"Riyadh\",\"addressCountry\":\"SA\"}}}</script></html>"
+ }
+]

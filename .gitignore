@@ -1,0 +1,19 @@
+node_modules/
+test/build/
+eval/out/
+calibration/private_*
+*.env
+.env*
+my_profile*.txt
+# your own workbook and private files never go in the repository
+*.xlsx
+!sample-data/job_search_tracker_template.xlsx
+private/
+PRIVATE_*
+__pycache__/
+
+# macOS and local tool settings
+.DS_Store
+.claude/settings.local.json
+*.log
+

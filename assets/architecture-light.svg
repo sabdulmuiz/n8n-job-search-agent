@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="500" viewBox="0 0 1400 500" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" role="img" aria-label="Workflow: targets, find roles, filter, score and contact, email and readiness, drafts, ready to review">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker></defs>
+<rect width="1400" height="500" rx="18" fill="#FFFFFF"/>
+<text x="36" y="56" font-size="13" font-weight="700" letter-spacing="1.6" fill="#59636E">HOW IT WORKS</text>
+<text x="36" y="92" font-size="26" font-weight="700" fill="#1F2328">From a target list to reviewed outreach: the model scores, code decides</text>
+<rect x="36.0" y="128" width="172.6" height="262" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="52.0" y="168" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#57606A">INPUT</text>
+<text x="52.0" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Target Companies</text>
+<text x="52.0" y="238" font-size="12.5" fill="#59636E">Status, market, track,</text>
+<text x="52.0" y="257" font-size="12.5" fill="#59636E">careers page, job link</text>
+<rect x="52.0" y="352" width="122.0" height="24" rx="12" fill="#EAEEF2"/><text x="113.0" y="368" font-size="11.5" font-weight="600" fill="#57606A" text-anchor="middle">Excel on OneDrive</text>
+<line x1="211.6" y1="259.0" x2="225.6" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="228.6" y="128" width="172.6" height="262" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect x="228.6" y="128" width="172.6" height="5" rx="2.5" fill="#0969DA"/>
+<circle cx="257.6" cy="164" r="13" fill="#0969DA"/><text x="257.6" y="169" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="244.6" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Find roles</text>
+<text x="244.6" y="238" font-size="12.5" fill="#59636E">Public ATS job JSON,</text>
+<text x="244.6" y="257" font-size="12.5" fill="#59636E">search as fallback</text>
+<rect x="244.6" y="352" width="60.0" height="24" rx="12" fill="#DDF4FF"/><text x="274.6" y="368" font-size="11.5" font-weight="600" fill="#0969DA" text-anchor="middle">Serper</text>
+<rect x="244.6" y="320" width="140.6" height="24" rx="12" fill="#DDF4FF"/><text x="314.9" y="336" font-size="11.5" font-weight="600" fill="#0969DA" text-anchor="middle">ATS job boards</text>
+<line x1="404.1" y1="259.0" x2="418.1" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="421.1" y="128" width="172.6" height="262" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect x="421.1" y="128" width="172.6" height="5" rx="2.5" fill="#8250DF"/>
+<circle cx="450.1" cy="164" r="13" fill="#8250DF"/><text x="450.1" y="169" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="437.1" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Filter (code)</text>
+<text x="437.1" y="238" font-size="12.5" fill="#59636E">Track, date, job</text>
+<text x="437.1" y="257" font-size="12.5" fill="#59636E">location, blockers.</text>
+<text x="437.1" y="276" font-size="12.5" fill="#59636E">0 LLM calls</text>
+<rect x="437.1" y="352" width="46.0" height="24" rx="12" fill="#FBEFFF"/><text x="460.1" y="368" font-size="11.5" font-weight="600" fill="#8250DF" text-anchor="middle">Code</text>
+<line x1="596.7" y1="259.0" x2="610.7" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="613.7" y="128" width="172.6" height="262" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect x="613.7" y="128" width="172.6" height="5" rx="2.5" fill="#1B7C83"/>
+<circle cx="642.7" cy="164" r="13" fill="#1B7C83"/><text x="642.7" y="169" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="629.7" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Score + contact</text>
+<text x="629.7" y="238" font-size="12.5" fill="#59636E">Rubric points, persona</text>
+<text x="629.7" y="257" font-size="12.5" fill="#59636E">ladder; code sets tiers</text>
+<rect x="629.7" y="352" width="88.0" height="24" rx="12" fill="#D8F5F5"/><text x="673.7" y="368" font-size="11.5" font-weight="600" fill="#1B7C83" text-anchor="middle">LLM call 1</text>
+<rect x="629.7" y="320" width="60.0" height="24" rx="12" fill="#D8F5F5"/><text x="659.7" y="336" font-size="11.5" font-weight="600" fill="#1B7C83" text-anchor="middle">Serper</text>
+<line x1="789.3" y1="259.0" x2="803.3" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="806.3" y="128" width="172.6" height="262" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect x="806.3" y="128" width="172.6" height="5" rx="2.5" fill="#1A7F37"/>
+<circle cx="835.3" cy="164" r="13" fill="#1A7F37"/><text x="835.3" y="169" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="822.3" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Email + readiness</text>
+<text x="822.3" y="238" font-size="12.5" fill="#59636E">Verified email +</text>
+<text x="822.3" y="257" font-size="12.5" fill="#59636E">contact_check, else</text>
+<text x="822.3" y="276" font-size="12.5" fill="#59636E">LinkedIn only</text>
+<rect x="822.3" y="352" width="46.0" height="24" rx="12" fill="#DAFBE1"/><text x="845.3" y="368" font-size="11.5" font-weight="600" fill="#1A7F37" text-anchor="middle">Code</text>
+<rect x="822.3" y="320" width="81.0" height="24" rx="12" fill="#DAFBE1"/><text x="862.8" y="336" font-size="11.5" font-weight="600" fill="#1A7F37" text-anchor="middle">Hunter.io</text>
+<line x1="981.9" y1="259.0" x2="995.9" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="998.9" y="128" width="172.6" height="262" rx="14" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect x="998.9" y="128" width="172.6" height="5" rx="2.5" fill="#BC4C00"/>
+<circle cx="1027.9" cy="164" r="13" fill="#BC4C00"/><text x="1027.9" y="169" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="1014.9" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Drafts</text>
+<text x="1014.9" y="238" font-size="12.5" fill="#59636E">LinkedIn note, email</text>
+<text x="1014.9" y="257" font-size="12.5" fill="#59636E">only if verified</text>
+<rect x="1014.9" y="352" width="88.0" height="24" rx="12" fill="#FFF1E5"/><text x="1058.9" y="368" font-size="11.5" font-weight="600" fill="#BC4C00" text-anchor="middle">LLM call 2</text>
+<line x1="1174.4" y1="259.0" x2="1188.4" y2="259.0" stroke="#8C959F" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1191.4" y="128" width="172.6" height="262" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1207.4" y="168" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#57606A">OUTPUT</text>
+<text x="1207.4" y="212" font-size="16.5" font-weight="700" fill="#1F2328">Ready to review</text>
+<text x="1207.4" y="238" font-size="12.5" fill="#59636E">Pipeline, Outreach,</text>
+<text x="1207.4" y="257" font-size="12.5" fill="#59636E">Holds and Runs</text>
+<rect x="1207.4" y="352" width="122.0" height="24" rx="12" fill="#EAEEF2"/><text x="1268.4" y="368" font-size="11.5" font-weight="600" fill="#57606A" text-anchor="middle">Excel on OneDrive</text>
+<rect x="36" y="420" width="1328" height="48" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+<circle cx="64.0" cy="444" r="4" fill="#0969DA"/><text x="202.0" y="449" font-size="14" font-weight="600" fill="#1F2328" text-anchor="middle">Every hold gets a row with a reason</text>
+<circle cx="403.2" cy="444" r="4" fill="#8250DF"/><text x="534.0" y="449" font-size="14" font-weight="600" fill="#1F2328" text-anchor="middle">Bounded daily batches, best first</text>
+<circle cx="756.8" cy="444" r="4" fill="#1B7C83"/><text x="866.0" y="449" font-size="14" font-weight="600" fill="#1F2328" text-anchor="middle">Nothing sends automatically</text>
+<circle cx="1132.0" cy="444" r="4" fill="#1A7F37"/><text x="1198.0" y="449" font-size="14" font-weight="600" fill="#1F2328" text-anchor="middle">100% free tiers</text>
+</svg>
